@@ -1,0 +1,1 @@
+{"name": "Dhikra", "short_name": "Dhikra", "start_url": "./", "scope": "./", "display": "standalone", "orientation": "portrait", "background_color": "#0d1b3d", "theme_color": "#0d1b3d", "lang": "fr", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
