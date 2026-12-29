@@ -12,7 +12,7 @@
 
 Dhikra n'a qu'un but : **que tu n'oublies plus tes adhkar.** Ceux du matin, du soir et du coucher sont prêts à lire, en quelques minutes.
 
-- 📿 **75 adhkar, chacun avec sa source** : matin, soir, sommeil, maison, mosquée, repas…
+- 📿 **74 adhkar, chacun avec sa source** : matin, soir, sommeil, maison, mosquée, repas…
 - 📖 **Une carte par dhikr** : l'arabe, la phonétique, la traduction, et une explication pour comprendre
 - ✅ **À ton rythme** : choisis tes adhkar, leur ordre et leur nombre
 - 🕌 **Les horaires de prière** de ta ville, et tes prières à cocher
